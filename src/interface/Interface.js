@@ -1,0 +1,1 @@
+// Coordinamento dell'interfaccia utente.
